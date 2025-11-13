@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Title -->
+    <title>Home</title>
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- css -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- start main sections -->
+    <main id="home">
+      <!-- start header -->
+      <header>
+        <img class="w-100" src="images/wraper.png" alt="" />
+      </header>
+      <!-- end header -->
+      <!-- start nav -->
+      <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-dark">
+        <div class="container py-1">
+          <div class="nav-brand d-flex align-items-center">
+            <img class="me-1" src="images/logo-sm.png" alt="" />
+            <span class="text-white text-uppercase"> Game Reviews </span>
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a
+                  data-category="mmorpg"
+                  class="nav-link active"
+                  aria-current="page"
+                  href="#"
+                  >MMORPG</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="shooter">SHOOTER</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="sailing">SAILING</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="permadeath"
+                  >PERMADEATH</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="superhero"
+                  >SUPERHERO</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="pixel">PIXEL</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- end nav -->
+
+      <!-- start home section -->
+      <section class="games py-5">
+        <div class="container">
+          <div class="row g-4" id="rowData"></div>
+        </div>
+      </section>
+      <!-- end home sections -->
+    </main>
+    <!-- end main section -->
+
+    <!-- start details section -->
+    <section
+      class="details min-vh-100 text-white d-none"
+      id="details"
+    ></section>
+    <!-- end details section -->
+    <div class="loader-container d-none" id="loader-container">
+      <span class="loader"></span>
+    </div>
+    <!-- JS bootstrap -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- main JS -->
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

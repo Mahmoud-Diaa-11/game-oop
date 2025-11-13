@@ -1,0 +1,131 @@
+/* start global style */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background-color: #32383e;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #25292e;
+  border-radius: 10px;
+  box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+body {
+  font-family: cursive;
+  background-color: #272b30;
+}
+/* end global style */
+
+/* start header style */
+header img {
+  max-height: 30vh;
+  object-fit: cover;
+}
+span {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+/* end header style */
+
+/* start nav style */
+nav {
+  background-color: #3a497b;
+  margin-top: -30px;
+  width: 75% !important;
+  margin-inline: auto;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+nav .nav-brand img {
+  width: 40px;
+}
+nav a {
+  color: #ffffff !important;
+  font-size: 12px;
+  transition: all 0.5s;
+}
+nav a:hover {
+  color: #0395c8 !important;
+}
+.nav-link.active {
+  color: #0395c8 !important;
+}
+nav span {
+  font-size: 20px;
+}
+/* end nav style */
+
+/* start home style */
+.card {
+  filter: grayscale(0.7);
+  transition: all 0.5s;
+  cursor: pointer;
+}
+.card:hover {
+  filter: none;
+  scale: 1.04;
+}
+.games .body-content span {
+  background-color: #0d6efd;
+  border-radius: 7px;
+}
+.card-body p {
+  color: #888a8d;
+}
+.card-footer span {
+  background-color: #32383e;
+  border-radius: 10px;
+  font-size: 11px !important;
+}
+/* end home style */
+
+/* start details style */
+.details {
+  position: absolute;
+  inset: 0;
+  background-color: #27282b;
+  z-index: 9999;
+}
+.details h1 {
+  font-size: 28px;
+}
+.details .details-content span {
+  border-radius: 7px;
+  background-color: #0dcaf0;
+  color: #000000 !important;
+}
+.details .details-content .description {
+  font-size: 14px;
+}
+/* end details style */
+
+/* start loader style */
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid #fff;
+  border-bottom-color: #ff3d00;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.loader-container {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.563);
+}
+/* end loader style */
